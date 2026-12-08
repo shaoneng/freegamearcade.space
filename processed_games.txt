@@ -1310,3 +1310,6 @@ https://www.onlinegames.io/jelly-sandbox-playground/
 https://www.onlinegames.io/splash-rivals/
 https://www.onlinegames.io/paintball-squad/
 https://www.onlinegames.io/blockcraft-shooter-2027/
+https://www.onlinegames.io/pickle-rally/
+https://www.onlinegames.io/ride-your-pet/
+https://www.onlinegames.io/panic-roll/
